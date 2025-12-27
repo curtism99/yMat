@@ -1,4 +1,5 @@
 .env
+.venv
 
 audio_storage/
 transcription_history.json
